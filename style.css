@@ -1,0 +1,8 @@
+#calculator {
+  border: 1px solid black;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  width: 20rem;
+  gap: 10px;
+}
